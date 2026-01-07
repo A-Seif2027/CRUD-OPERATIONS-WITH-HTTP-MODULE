@@ -1,0 +1,14 @@
+{
+  "name": "crud_http",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Http.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
